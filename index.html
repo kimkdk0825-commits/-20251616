@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>동양미래대학교 | 로봇소프트웨어과</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <!-- Global Univ Nav -->
+        <div class="top-nav">
+            <div class="top-nav-container">
+                <div class="global-links">
+                    <a href="https://www.dongyang.ac.kr/dongyang/index.do">대학소개</a>
+                    <a href="https://ipsi.dongyang.ac.kr/ipsi/index.do">입학</a>
+                    <a href="https://www.dongyang.ac.kr/dongyang/130/subview.do" class="active">학부·학과</a>
+                    <a href="https://www.dongyang.ac.kr/dongyang/160/subview.do">학사안내</a>
+                    <a href="https://www.dongyang.ac.kr/dongyang/226/subview.do">대학생활</a>
+                </div>
+                <div class="util-links">
+                    <div class="lang-switcher">
+                        <span onclick="changeLanguage('ko')">KR</span> | 
+                        <span onclick="changeLanguage('en')">EN</span> | 
+                        <span onclick="changeLanguage('zh-CN')">CN</span> | 
+                        <span onclick="changeLanguage('ja')">JP</span>
+                    </div>
+                    <div id="google_translate_element" style="display:none"></div>
+                </div>
+            </div>
+        </div>
+        <div class="header-container">
+            <div class="logo">
+                <svg width="50" height="40" viewBox="0 0 120 100" style="margin-right: 12px;">
+                    <!-- DMU Book Logo Recreated -->
+                    <path d="M10 80 Q60 90 110 80 L110 30 Q60 40 10 30 Z" fill="#0072bc"/>
+                    <path d="M15 35 L55 42 L55 82 L15 75 Z" fill="white" opacity="0.1"/>
+                    <path d="M60 40 L105 35 L105 75 L60 82 Z" fill="white" opacity="0.1"/>
+                    <path d="M60 40 L60 85" stroke="white" stroke-width="2"/>
+                    <path d="M25 45 L50 48 M25 55 L50 58 M25 65 L50 68" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M70 48 L95 45 M70 58 L95 55 M70 68 L95 65" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                <span class="dept-name">로봇소프트웨어과</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="javascript:void(0)" onclick="showPage('intro')">학과소개</a></li>
+                    <li><a href="javascript:void(0)" onclick="showPage('curriculum')">교육과정</a></li>
+                    <li><a href="javascript:void(0)" onclick="showPage('faculty')">교수소개</a></li>
+                    <li><a href="javascript:void(0)" onclick="showPage('album')">학과앨범</a></li>
+                    <li><a href="javascript:void(0)" onclick="showPage('notice')">학과공지</a></li>
+                    <li><a href="#board" onclick="showPage('home')">자유게시판</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Main Dashboard (Initial View) -->
+        <div id="view-home">
+        <section class="hero-banner">
+            <div class="banner-content">
+                <h2>로봇소프트웨어과</h2>
+                <p>로봇소프트웨어 분야를 이끌 인재양성의 중심</p>
+                <h1>Robot Software</h1>
+                <div class="contact-info">
+                    <span><i class="fas fa-map-marker-alt"></i> 4호관 208호</span>
+                    <span><i class="fas fa-phone"></i> 02-2610-1832</span>
+                    <span><i class="fas fa-envelope"></i> yjyang@dongyang.ac.kr</span>
+                </div>
+            </div>
+            <div class="banner-mascot">
+                <img src="https://img.freepik.com/free-vector/cute-robot-waving-hand-cartoon-vector-icon-illustration-science-technology-icon-concept-isolated-premium-vector-flat-cartoon-style_138676-3744.jpg" alt="Mascot">
+            </div>
+        </section>
+
+        <section class="content-grid">
+            <div class="announcements">
+                <div class="section-title">
+                    <h3>학과공지</h3>
+                    <a href="https://www.dongyang.ac.kr/dmu/4502/subview.do" target="_blank" class="more-btn">+</a>
+                </div>
+                <ul class="notice-list">
+                    <li onclick="window.open('https://www.dongyang.ac.kr/dmu/4502/subview.do', '_blank')" style="cursor:pointer">
+                        <span class="notice-tag">[학사]</span>
+                        <p>2026학년도 1학기 수강신청 안내</p>
+                        <span class="date">2026.04.28</span>
+                    </li>
+                    <li onclick="window.open('https://www.dongyang.ac.kr/dmu/4502/subview.do', '_blank')" style="cursor:pointer">
+                        <span class="notice-tag">[취업]</span>
+                        <p>로봇 산업체 인턴십 프로그램 모집</p>
+                        <span class="date">2026.04.23</span>
+                    </li>
+                    <li onclick="window.open('https://www.dongyang.ac.kr/dmu/4502/subview.do', '_blank')" style="cursor:pointer">
+                        <span class="notice-tag">[공지]</span>
+                        <p>스마트팩토리 실무 특강 안내</p>
+                        <span class="date">2026.04.17</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="services">
+                <div class="section-title">
+                    <h3>주요 서비스</h3>
+                </div>
+                <div class="service-icons">
+                    <div class="icon-card" onclick="window.open('https://portal.dongyang.ac.kr/', '_blank')">
+                        <i class="fas fa-globe"></i>
+                        <span>e-서비스</span>
+                    </div>
+                    <div class="icon-card" onclick="window.open('https://lib.dongyang.ac.kr/', '_blank')">
+                        <i class="fas fa-book"></i>
+                        <span>도서관</span>
+                    </div>
+                    <div class="icon-card" onclick="window.open('https://www.dongyang.ac.kr/dongyang/192/subview.do', '_blank')">
+                        <i class="fas fa-user-graduate"></i>
+                        <span>수강신청</span>
+                    </div>
+                    <div class="icon-card" onclick="window.open('https://www.dongyang.ac.kr/dmu/index.do', '_blank')">
+                        <i class="fas fa-id-card"></i>
+                        <span>동양미래대 홈</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="clubs-section">
+            <div class="section-title">
+                <h3>전공동아리</h3>
+            </div>
+            </div>
+        </section>
+
+        <section class="clubs-section">
+            <div class="section-title">
+                <h3>전공동아리</h3>
+            </div>
+            <div class="club-tabs">
+                <button class="tab-btn active" onclick="showClub('MAS')">MAS</button>
+                <button class="tab-btn" onclick="showClub('MCA')">MCA</button>
+                <button class="tab-btn" onclick="showClub('MoAS')">MoAS</button>
+                <button class="tab-btn" onclick="showClub('SMART')">SMART</button>
+                <button class="tab-btn" onclick="showClub('UR')">UR</button>
+                <button class="tab-btn" onclick="showClub('지능형로봇')">지능형로봇</button>
+            </div>
+            <div id="club-display" class="club-content">
+                <!-- Club info loaded by JS -->
+            </div>
+        </section>
+        </div> <!-- End of view-home -->
+
+        <!-- Subpage Content Display -->
+        <div id="view-subpage" class="subpage-container" style="display:none">
+            <div id="subpage-content">
+                <!-- Content injected by JS -->
+            </div>
+            <div style="text-align:center; margin: 40px 0;">
+                <button class="primary-btn" onclick="showPage('home')">메인 화면으로 돌아가기</button>
+            </div>
+        </div>
+
+        <section id="board" class="board-section">
+            <div class="section-title">
+                <h3>자유게시판</h3>
+            </div>
+            <div class="board-container">
+                <div class="board-header">
+                    <button id="btn-write" class="primary-btn">글쓰기</button>
+                </div>
+                <div id="post-list" class="post-list">
+                    <!-- Posts will be loaded here -->
+                    <div class="loading">게시글을 불러오는 중...</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Post Form Modal -->
+    <div id="post-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modal-title">새 글 작성</h3>
+            <form id="post-form">
+                <input type="hidden" id="edit-id">
+                <input type="text" id="post-author" placeholder="작성자" required>
+                <input type="password" id="post-password" placeholder="비밀번호(수정/삭제용)" required>
+                <input type="text" id="post-title" placeholder="제목" required>
+                <textarea id="post-content" placeholder="내용을 입력하세요" required></textarea>
+                <button type="submit" class="submit-btn">등록하기</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Post Detail Modal -->
+    <div id="detail-modal" class="modal">
+        <div class="modal-content detail-content">
+            <span class="close-detail">&times;</span>
+            <div id="detail-body">
+                <!-- Detail content loaded here -->
+            </div>
+            <div class="comment-section">
+                <h4>댓글</h4>
+                <div id="comment-list"></div>
+                <form id="comment-form">
+                    <input type="text" id="comment-author" placeholder="닉네임" required>
+                    <textarea id="comment-text" placeholder="댓글을 입력하세요" required></textarea>
+                    <button type="submit">댓글 등록</button>
+                </form>
+            </div>
+            <div class="detail-actions">
+                <button id="btn-edit" class="edit-btn">수정</button>
+                <button id="btn-delete" class="delete-btn">삭제</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDK (호환성이 높은 Compat 버전) -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
+    
+    <!-- 구글 번역 연동 스크립트 -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'ko',
+                includedLanguages: 'ko,en,zh-CN,ja',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <!-- 우리 게시판 코드 (module 제거) -->
+    <script src="app.js"></script>
+</body>
+</html>
